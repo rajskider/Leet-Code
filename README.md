@@ -20,6 +20,7 @@
 | [0078-subsets](https://github.com/rajskider/Leet-Code/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/rajskider/Leet-Code/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajskider/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/rajskider/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/rajskider/Leet-Code/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/rajskider/Leet-Code/tree/master/0136-single-number) |
@@ -324,6 +325,7 @@
 | [0020-valid-parentheses](https://github.com/rajskider/Leet-Code/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/rajskider/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajskider/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/rajskider/Leet-Code/tree/master/0155-min-stack) |
 | [0445-add-two-numbers-ii](https://github.com/rajskider/Leet-Code/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/rajskider/Leet-Code/tree/master/0682-baseball-game) |
@@ -342,6 +344,7 @@
 | [0054-spiral-matrix](https://github.com/rajskider/Leet-Code/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/rajskider/Leet-Code/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/rajskider/Leet-Code/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rajskider/Leet-Code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0980-unique-paths-iii](https://github.com/rajskider/Leet-Code/tree/master/0980-unique-paths-iii) |
 | [1572-matrix-diagonal-sum](https://github.com/rajskider/Leet-Code/tree/master/1572-matrix-diagonal-sum) |
@@ -378,6 +381,7 @@
 | [0032-longest-valid-parentheses](https://github.com/rajskider/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/rajskider/Leet-Code/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/rajskider/Leet-Code/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/rajskider/Leet-Code/tree/master/0115-distinct-subsequences) |
 | [0509-fibonacci-number](https://github.com/rajskider/Leet-Code/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -499,6 +503,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajskider/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
