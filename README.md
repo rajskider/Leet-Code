@@ -299,6 +299,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rajskider/Leet-Code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rajskider/Leet-Code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/rajskider/Leet-Code/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajskider/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -312,6 +313,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/rajskider/Leet-Code/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rajskider/Leet-Code/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/rajskider/Leet-Code/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -339,6 +341,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/rajskider/Leet-Code/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2390-removing-stars-from-a-string](https://github.com/rajskider/Leet-Code/tree/master/2390-removing-stars-from-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/rajskider/Leet-Code/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
 | ------- |
