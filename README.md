@@ -128,6 +128,7 @@
 | [0367-valid-perfect-square](https://github.com/rajskider/Leet-Code/tree/master/0367-valid-perfect-square) |
 | [0445-add-two-numbers-ii](https://github.com/rajskider/Leet-Code/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rajskider/Leet-Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0458-poor-pigs](https://github.com/rajskider/Leet-Code/tree/master/0458-poor-pigs) |
 | [0504-base-7](https://github.com/rajskider/Leet-Code/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/rajskider/Leet-Code/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/rajskider/Leet-Code/tree/master/0509-fibonacci-number) |
@@ -407,6 +408,7 @@
 | [0070-climbing-stairs](https://github.com/rajskider/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/rajskider/Leet-Code/tree/master/0115-distinct-subsequences) |
+| [0458-poor-pigs](https://github.com/rajskider/Leet-Code/tree/master/0458-poor-pigs) |
 | [0509-fibonacci-number](https://github.com/rajskider/Leet-Code/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -446,6 +448,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/rajskider/Leet-Code/tree/master/0062-unique-paths) |
+| [0458-poor-pigs](https://github.com/rajskider/Leet-Code/tree/master/0458-poor-pigs) |
 | [1201-ugly-number-iii](https://github.com/rajskider/Leet-Code/tree/master/1201-ugly-number-iii) |
 ## Prefix Sum
 |  |
