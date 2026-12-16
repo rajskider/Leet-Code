@@ -23,6 +23,7 @@
 | [0085-maximal-rectangle](https://github.com/rajskider/Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/rajskider/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/rajskider/Leet-Code/tree/master/0090-subsets-ii) |
+| [0135-candy](https://github.com/rajskider/Leet-Code/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/rajskider/Leet-Code/tree/master/0136-single-number) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/rajskider/Leet-Code/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajskider/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -334,6 +335,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0135-candy](https://github.com/rajskider/Leet-Code/tree/master/0135-candy) |
 | [0680-valid-palindrome-ii](https://github.com/rajskider/Leet-Code/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/rajskider/Leet-Code/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajskider/Leet-Code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
