@@ -34,6 +34,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/rajskider/Leet-Code/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rajskider/Leet-Code/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rajskider/Leet-Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0455-assign-cookies](https://github.com/rajskider/Leet-Code/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rajskider/Leet-Code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajskider/Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/rajskider/Leet-Code/tree/master/0682-baseball-game) |
@@ -238,6 +239,7 @@
 | [0242-valid-anagram](https://github.com/rajskider/Leet-Code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/rajskider/Leet-Code/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/rajskider/Leet-Code/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/rajskider/Leet-Code/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajskider/Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/rajskider/Leet-Code/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajskider/Leet-Code/tree/master/0977-squares-of-a-sorted-array) |
@@ -264,6 +266,7 @@
 | [0148-sort-list](https://github.com/rajskider/Leet-Code/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajskider/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/rajskider/Leet-Code/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/rajskider/Leet-Code/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/rajskider/Leet-Code/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/rajskider/Leet-Code/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/rajskider/Leet-Code/tree/master/0876-middle-of-the-linked-list) |
@@ -338,6 +341,7 @@
 |  |
 | ------- |
 | [0135-candy](https://github.com/rajskider/Leet-Code/tree/master/0135-candy) |
+| [0455-assign-cookies](https://github.com/rajskider/Leet-Code/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/rajskider/Leet-Code/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/rajskider/Leet-Code/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajskider/Leet-Code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -556,4 +560,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/rajskider/Leet-Code/tree/master/1201-ugly-number-iii) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/rajskider/Leet-Code/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
