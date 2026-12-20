@@ -17,6 +17,7 @@
 | [0054-spiral-matrix](https://github.com/rajskider/Leet-Code/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/rajskider/Leet-Code/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/rajskider/Leet-Code/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/rajskider/Leet-Code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/rajskider/Leet-Code/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/rajskider/Leet-Code/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajskider/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
@@ -235,6 +236,7 @@
 | [0016-3sum-closest](https://github.com/rajskider/Leet-Code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/rajskider/Leet-Code/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/rajskider/Leet-Code/tree/master/0047-permutations-ii) |
+| [0075-sort-colors](https://github.com/rajskider/Leet-Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rajskider/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/rajskider/Leet-Code/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/rajskider/Leet-Code/tree/master/0242-valid-anagram) |
@@ -259,6 +261,7 @@
 | [0018-4sum](https://github.com/rajskider/Leet-Code/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rajskider/Leet-Code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/rajskider/Leet-Code/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/rajskider/Leet-Code/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rajskider/Leet-Code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/rajskider/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/rajskider/Leet-Code/tree/master/0125-valid-palindrome) |
@@ -566,5 +569,10 @@
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rajskider/Leet-Code/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/rajskider/Leet-Code/tree/master/0455-assign-cookies) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rajskider/Leet-Code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
