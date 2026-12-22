@@ -228,6 +228,7 @@
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rajskider/Leet-Code/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rajskider/Leet-Code/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rajskider/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rajskider/Leet-Code/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3866-first-unique-even-element](https://github.com/rajskider/Leet-Code/tree/master/3866-first-unique-even-element) |
 ## Sorting
@@ -253,6 +254,7 @@
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/rajskider/Leet-Code/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rajskider/Leet-Code/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2785-sort-vowels-in-a-string](https://github.com/rajskider/Leet-Code/tree/master/2785-sort-vowels-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajskider/Leet-Code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -289,6 +291,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/rajskider/Leet-Code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/rajskider/Leet-Code/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/rajskider/Leet-Code/tree/master/2351-first-letter-to-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3866-first-unique-even-element](https://github.com/rajskider/Leet-Code/tree/master/3866-first-unique-even-element) |
 ## String
 |  |
@@ -328,6 +331,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rajskider/Leet-Code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rajskider/Leet-Code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/rajskider/Leet-Code/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajskider/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -356,6 +360,7 @@
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/rajskider/Leet-Code/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rajskider/Leet-Code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rajskider/Leet-Code/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajskider/Leet-Code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
