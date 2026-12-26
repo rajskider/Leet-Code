@@ -81,6 +81,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/rajskider/Leet-Code/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajskider/Leet-Code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rajskider/Leet-Code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/rajskider/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/rajskider/Leet-Code/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rajskider/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rajskider/Leet-Code/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -230,6 +231,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/rajskider/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rajskider/Leet-Code/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/rajskider/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/rajskider/Leet-Code/tree/master/3866-first-unique-even-element) |
 ## Sorting
 |  |
@@ -256,6 +258,7 @@
 | [2785-sort-vowels-in-a-string](https://github.com/rajskider/Leet-Code/tree/master/2785-sort-vowels-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajskider/Leet-Code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/rajskider/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -348,6 +351,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rajskider/Leet-Code/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/rajskider/Leet-Code/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/rajskider/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
