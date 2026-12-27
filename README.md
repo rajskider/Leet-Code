@@ -156,6 +156,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/rajskider/Leet-Code/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rajskider/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rajskider/Leet-Code/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/rajskider/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -337,6 +338,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajskider/Leet-Code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajskider/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/rajskider/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -352,6 +354,7 @@
 | [3360-stone-removal-game](https://github.com/rajskider/Leet-Code/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rajskider/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/rajskider/Leet-Code/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/rajskider/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
