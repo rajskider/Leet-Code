@@ -598,4 +598,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rajskider/Leet-Code/tree/master/0075-sort-colors) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/rajskider/Leet-Code/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
